@@ -9,7 +9,7 @@ Recently my vacuum will stop randomly while performing a job and report a "wheel
 ![IMG_6533](https://github.com/bfg100k/Viomi-S9-HA-Integration/assets/2188087/fc2fdbf1-f997-4c3d-a865-e2da9f7dfdfc)
 3. Undo 3 screws holding the wheel module.
 ![IMG_6526](https://github.com/bfg100k/Viomi-S9-HA-Integration/assets/2188087/3748ba6f-c422-4264-a61c-7485690ca752)
-4. Grab the wheel and gently lift the module out of the chassis. Note that there is a cable attaching the wheel module to the motherboard. To fully detach the wheel module, you will need to undo the front bumper and another layer of the bottom casing to get to the cable connector. I've found that to service the wheel, I can leave the cable intact as it *just* long enough to allow the wheel module to come free of the chassis. 
+4. Grab the wheel and gently lift the module out of the chassis. Note that there is a cable attaching the wheel module to the motherboard. To fully detach the wheel module, you will need to undo the front bumper and another layer of the bottom casing to get to the cable connector. I've found that to service the wheel, I can leave the cable intact as it is *just* long enough to allow the wheel module to come free of the chassis. 
 5. Undo 3 screws to separate the lower-outer casing. 
 ![IMG_6522](https://github.com/bfg100k/Viomi-S9-HA-Integration/assets/2188087/c3357bf9-03dd-497a-b2e2-cad847f96ae3)
 Be aware that there is a spring that is under tension holding the two halves of the casing so be careful as you separate them. You will need to remove the spring to fully separate them.
